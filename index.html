@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>心动520 - 让爱更有仪式感</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== NAV ====== -->
+  <nav class="nav" id="nav">
+    <div class="nav__container container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">❤</span>
+        <span class="nav__logo-text">心动<span class="nav__logo-highlight">520</span></span>
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li class="nav__item"><a href="#hero" class="nav__link active">首页</a></li>
+        <li class="nav__item"><a href="#products" class="nav__link">全部商品</a></li>
+        <li class="nav__item"><a href="#flash" class="nav__link">限时特惠</a></li>
+        <li class="nav__item"><a href="#guide" class="nav__link">礼品指南</a></li>
+        <li class="nav__item"><a href="#story" class="nav__link">品牌故事</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="nav__action" aria-label="搜索"><i class="fas fa-search"></i></button>
+        <button class="nav__action nav__cart" aria-label="购物车">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="nav__cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="nav__action" aria-label="用户"><i class="far fa-user"></i></button>
+        <button class="nav__toggle" id="navToggle" aria-label="菜单"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__particles" id="heroParticles"></div>
+    <div class="hero__content container">
+      <div class="hero__badge">💝 2026 · 520 心动告白季</div>
+      <h1 class="hero__title">
+        <span class="hero__title-line">每一份礼物</span>
+        <span class="hero__title-line hero__title-line--accent">都是「我爱你」</span>
+      </h1>
+      <p class="hero__subtitle">用一份走心的礼物，告诉TA——你在认真想着TA</p>
+      <div class="hero__cta">
+        <a href="#products" class="btn btn--primary btn--lg">
+          <i class="fas fa-heart"></i> 立即选礼
+        </a>
+        <div class="hero__countdown" id="countdown">
+          <span class="hero__countdown-label">距520还有</span>
+          <div class="hero__countdown-timer">
+            <div class="hero__countdown-block"><span id="cdDays">00</span><small>天</small></div>
+            <span class="hero__countdown-colon">:</span>
+            <div class="hero__countdown-block"><span id="cdHours">00</span><small>时</small></div>
+            <span class="hero__countdown-colon">:</span>
+            <div class="hero__countdown-block"><span id="cdMinutes">00</span><small>分</small></div>
+            <span class="hero__countdown-colon">:</span>
+            <div class="hero__countdown-block"><span id="cdSeconds">00</span><small>秒</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>向下探索</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ====== CATEGORIES ====== -->
+  <section class="categories section" id="categories">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">挑选一份 <span class="section__title-accent">心动好礼</span></h2>
+        <p class="section__desc">为TA找到最契合心意的惊喜</p>
+      </div>
+      <div class="categories__grid">
+        <a href="#" class="category__card">
+          <div class="category__icon" style="--cat-color: #E83E5D;">💍</div>
+          <h3 class="category__name">珠宝首饰</h3>
+          <p class="category__count">128 件好物</p>
+        </a>
+        <a href="#" class="category__card">
+          <div class="category__icon" style="--cat-color: #FF6B8A;">💄</div>
+          <h3 class="category__name">美妆护肤</h3>
+          <p class="category__count">96 件好物</p>
+        </a>
+        <a href="#" class="category__card">
+          <div class="category__icon" style="--cat-color: #D4A84B;">🌹</div>
+          <h3 class="category__name">鲜花礼盒</h3>
+          <p class="category__count">64 件好物</p>
+        </a>
+        <a href="#" class="category__card">
+          <div class="category__icon" style="--cat-color: #C9A96E;">🍫</div>
+          <h3 class="category__name">甜蜜美食</h3>
+          <p class="category__count">52 件好物</p>
+        </a>
+        <a href="#" class="category__card">
+          <div class="category__icon" style="--cat-color: #E83E5D;">👫</div>
+          <h3 class="category__name">情侣专属</h3>
+          <p class="category__count">76 件好物</p>
+        </a>
+        <a href="#" class="category__card">
+          <div class="category__icon" style="--cat-color: #FF6B8A;">🎁</div>
+          <h3 class="category__name">创意好物</h3>
+          <p class="category__count">43 件好物</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== HOT PRODUCTS ====== -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">🔥 520 <span class="section__title-accent">热销爆款</span></h2>
+        <p class="section__desc">大家都在买的高人气礼物</p>
+      </div>
+      <div class="products__grid" id="productGrid"></div>
+      <div class="products__more">
+        <button class="btn btn--outline">查看全部商品 <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FLASH SALE ====== -->
+  <section class="flash section" id="flash">
+    <div class="container">
+      <div class="section__header section__header--light">
+        <h2 class="section__title">⚡ 限时 <span class="section__title-accent">特惠</span></h2>
+        <p class="section__desc">手慢无 · 每一件都是惊喜价</p>
+      </div>
+      <div class="flash__grid">
+        <div class="flash__card flash__card--1">
+          <div class="flash__badge">🔥 已抢 86%</div>
+          <div class="flash__info">
+            <h3 class="flash__name">💄 迪奥烈焰口红礼盒</h3>
+            <p class="flash__desc">热门色号999+888 双支装</p>
+            <div class="flash__price">
+              <span class="flash__price-current">¥299</span>
+              <span class="flash__price-old">¥520</span>
+            </div>
+            <div class="flash__progress">
+              <div class="flash__progress-bar" style="width:86%"></div>
+              <span class="flash__progress-text">仅剩 14%</span>
+            </div>
+            <button class="btn btn--primary btn--sm" onclick="addToCart(this)"><i class="fas fa-bolt"></i> 立即抢购</button>
+          </div>
+        </div>
+        <div class="flash__card flash__card--2">
+          <div class="flash__badge">🎀 赠永生花</div>
+          <div class="flash__info">
+            <h3 class="flash__name">💎 黄金转运珠手链</h3>
+            <p class="flash__desc">足金打造 · 买即赠永生花礼盒</p>
+            <div class="flash__price">
+              <span class="flash__price-current">¥888</span>
+              <span class="flash__price-old">¥1280</span>
+            </div>
+            <div class="flash__progress">
+              <div class="flash__progress-bar" style="width:63%"></div>
+              <span class="flash__progress-text">仅剩 37%</span>
+            </div>
+            <button class="btn btn--primary btn--sm" onclick="addToCart(this)"><i class="fas fa-bolt"></i> 立即抢购</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== GIFT GUIDE ====== -->
+  <section class="guide section" id="guide">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">📖 520 <span class="section__title-accent">送礼指南</span></h2>
+        <p class="section__desc">按对象挑选，闭眼入不踩雷</p>
+      </div>
+      <div class="guide__tabs" id="guideTabs">
+        <button class="guide__tab active" data-tab="her">💝 送女友</button>
+        <button class="guide__tab" data-tab="him">💙 送男友</button>
+        <button class="guide__tab" data-tab="friend">👯 送闺蜜</button>
+        <button class="guide__tab" data-tab="self">✨ 送自己</button>
+      </div>
+      <div class="guide__content">
+        <div class="guide__panel active" id="guideHer">
+          <div class="guide__grid"></div>
+        </div>
+        <div class="guide__panel" id="guideHim">
+          <div class="guide__grid"></div>
+        </div>
+        <div class="guide__panel" id="guideFriend">
+          <div class="guide__grid"></div>
+        </div>
+        <div class="guide__panel" id="guideSelf">
+          <div class="guide__grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BRAND STORY ====== -->
+  <section class="story section" id="story">
+    <div class="container">
+      <div class="story__inner">
+        <div class="story__content">
+          <span class="story__tag">💌 关于520</span>
+          <h2 class="story__title">因「520」谐音「我爱你」</h2>
+          <p class="story__text">
+            5月20日，原本只是日历上平凡的一天。<br>
+            但因为数字「520」与「我爱你」的谐音，<br>
+            这一天被赋予了最浪漫的意义。
+          </p>
+          <p class="story__text">
+            在这特别的一天，<br>
+            一份精心挑选的礼物，是对爱最好的告白。<br>
+            它不必昂贵，但一定走心。
+          </p>
+          <div class="story__divider">
+            <span>❤</span><span>❤</span><span>❤</span>
+          </div>
+          <blockquote class="story__quote">
+            "爱不是彼此凝望，而是一起望向同一个远方。"
+            <cite>—— 安托万·德·圣-埃克苏佩里</cite>
+          </blockquote>
+        </div>
+        <div class="story__visual">
+          <div class="story__heart">
+            <i class="fas fa-heart"></i>
+            <div class="story__heart-text">520</div>
+            <div class="story__heart-pulse"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NEWSLETTER ====== -->
+  <section class="newsletter section">
+    <div class="container">
+      <div class="newsletter__inner">
+        <h2 class="newsletter__title">💌 订阅520专属福利</h2>
+        <p class="newsletter__desc">第一时间获取限定好物 & 独家优惠券</p>
+        <form class="newsletter__form" onsubmit="return false">
+          <input type="email" class="newsletter__input" placeholder="输入你的邮箱地址" required>
+          <button type="submit" class="btn btn--primary"><i class="fas fa-paper-plane"></i> 订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="footer__brand">
+            <span class="footer__logo">❤ 心动520</span>
+            <p class="footer__desc">让爱更有仪式感。<br>每一份礼物，都是用心说爱你。</p>
+          </div>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="微信"><i class="fab fa-weixin"></i></a>
+            <a href="#" class="footer__social-link" aria-label="微博"><i class="fab fa-weibo"></i></a>
+            <a href="#" class="footer__social-link" aria-label="小红书"><i class="fab fa-reddit-alien"></i></a>
+            <a href="#" class="footer__social-link" aria-label="抖音"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__title">购物指南</h4>
+          <ul class="footer__links">
+            <li><a href="#">全部商品</a></li>
+            <li><a href="#">限时特惠</a></li>
+            <li><a href="#">礼品指南</a></li>
+            <li><a href="#">520限定</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__title">客户服务</h4>
+          <ul class="footer__links">
+            <li><a href="#">帮助中心</a></li>
+            <li><a href="#">配送说明</a></li>
+            <li><a href="#">退换政策</a></li>
+            <li><a href="#">联系客服</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__title">关于我们</h4>
+          <ul class="footer__links">
+            <li><a href="#">品牌故事</a></li>
+            <li><a href="#">隐私政策</a></li>
+            <li><a href="#">用户协议</a></li>
+            <li><a href="#">加入我们</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 心动520商城 <span class="footer__sep">|</span> 让爱更有仪式感 ❤</p>
+        <div class="footer__payment">
+          <i class="fab fa-alipay"></i>
+          <i class="fab fa-weixin"></i>
+          <i class="fas fa-credit-card"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== BACK TO TOP ====== -->
+  <button class="backtotop" id="backToTop" aria-label="回到顶部">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
